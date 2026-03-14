@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#maingroup{
+    height: 100%;
+    width: 100%;
+    align-content: space-around;
+}
+#GA{
+    width:100%;
+    height:25%;
+    margin: 5px;
+    background-color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+}
+#GA1{
+    width:10%;
+    height: 90%;
+     border: 5px solid black;
+    background-color:#7ff007;
+}
+#GA2{
+    width: 70%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GA3{
+    width: 10%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GB{
+    width:100%;
+    height: 25%;
+    margin: 5px;
+    background-color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#GB1{
+    width: 65%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GB2{
+    width: 8%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GB3{
+    width: 16%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GC{
+    width: 100%;
+    height: 25%;
+    margin: 5px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#GC1{
+    width: 10%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GC2{
+    width: 25%;
+    height: 90%;
+    border: 5px solid black;
+    background-color: #7ff007;
+}
+#GC3{
+    width:55%;
+    height: 90%;
+    border: 5px solid black;
+    background-color: #7ff007;
+}
+#GD{
+    width: 100%;
+    height: 25%;
+    margin: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#GD1{
+    width: 20%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GD2{
+     width: 10%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GD3{
+     width: 20%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GD4{
+     width: 10%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+#GD5{
+     width: 20%;
+    height: 90%;
+     border: 5px solid black;
+    background-color: #7ff007;
+}
+
+/* add border 2% color black, reduce all the 25% in the mid groups for the border to show*/

@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+}
+.dashboard{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 14fr;
+    grid-template-areas:
+    "sidebar searchbar"
+    "sidebar mainbody"
+    ;
+    height: 100vh;
+    width: 100%;
+}
+#mainbody{
+    grid-area: mainbody;
+    background-color: #ffffff;
+    padding: 20px;
+    gap: 5px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1.5fr 1.5fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+    "overview1 overview2 overview3"
+    "overview4 overview4 overview4"
+    "card1 card1 card2"
+    "card1 card1 card3"
+     ;
+}
+.overview1{
+    grid-area: overview1;
+}
+.overview2{
+    grid-area: overview2;
+}
+.overview3{
+    grid-area: overview3;
+}
+.overview4{
+    grid-area: overview4;
+}
+.card1{
+    grid-area: card1;
+}
+.card2{
+    grid-area: card2;
+}
+.card2{
+    grid-area: card2;
+}
+.card3{
+    grid-area: card3;
+}
+.card overview{
+    border: 3px solid #2c3e50;
+}
+.card{
+    border: 3px solid #00ffff;
+    border-radius: 8px;
+}
+.mainc{
+    border: 3px solid #ff4343;
+    border-radius: 8px;
+}
+#sidebar{
+    grid-area: sidebar;
+    background-color: #000000;
+    padding: 20px;
+}
+#searchbar{
+    grid-area: searchbar;
+    background-color: antiquewhite;
+    padding: 5px;
+}
+#logo{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#links{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 20px;
+}
+#imglogo{
+    width:50%;
+}
+.iconlink{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.icon, .iconlink h1{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+#links a{
+    text-decoration: none;
+}
+.fa-regular{
+    color: #ffffff;
+    margin-top: 7px;
+}
+.icon, .iconlink h2{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.fa-solid{
+    color: #ffffff;
+    margin-top: 7px;
+}
+.icon, .iconlink h3{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.icon, .iconlink h4{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.icon, .iconlink h5{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.icon, .iconlink h6{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.5rem;
+}

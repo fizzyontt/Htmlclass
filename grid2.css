@@ -1,0 +1,51 @@
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+     "hero b b"
+     "hero c c"
+     "d e f"
+     "g g g"
+    ;
+    gap: 8px;
+}
+.card{
+    border-radius: 8px;
+    padding: 5px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+}
+#hero{
+    grid-area: hero;
+    background-color: wheat;
+
+}
+.b{
+    grid-area: b;
+    background-color: coral;
+}
+.c{
+    grid-area: c;
+    background-color: coral;
+}
+.d{
+    grid-area: d;
+    background-color: coral;
+}
+.e{
+    grid-area: e;
+    background-color: coral;
+}
+.f{
+    grid-area: f;
+    background-color: coral;
+}
+.g{
+    grid-area: g;
+    background-color: coral;
+}

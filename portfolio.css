@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(images/modern\ geometric\ purple\ with\ silver\ background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.sidebg{
+    width: 100%;
+    height: 100%;
+}
+#maintn{
+    width: 100%;
+    height: 220vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.navbar{
+    width: 100%;
+    height: 60px;
+    background-color: fuchsia;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.nav-links{
+    display: flex;
+}
+.navbar h6{
+    margin-left: 10px;
+    font-weight: bold;
+    color: #ffffff;
+}
+.nv{
+    margin-right: 10px;
+    padding: 5px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#profilecont{
+    width: 99.7%;
+    height: 330px;
+    border: 3px solid white;
+    border-radius: 5px;
+    background-image: url(images/mountain-night-sky-landscape-vector.jpg);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+#avatar{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    transform: translateY(70px);
+    object-fit: cover;
+    border: 3px solid magenta;
+    position: relative;
+    top: -70;
+    left: 90;
+}
+.listt{
+    position: relative;
+    right: 750;
+    top: 50;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: magenta;
+    gap: 20px;
+    white-space: nowrap;
+}
+
+#maininf, #sidetxt{
+    position: relative;
+    left: 150;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    color: #ffffff;
+}
+.info-sections {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.info {
+  width: 40%;
+  min-height: 250px;
+  padding: 20px;
+  margin-left: 400px;
+  border-radius: 10px;
+  color: #333;
+  line-height: 1.6;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background-color: #f5f5f5; /* temporary background */
+  position: absolute;
+}
+
+.experience {
+  top: 40;
+  left: 100px;
+  z-index: 1;
+  transform: translateX(-40px);
+  border: 2px solid #8a2be2;
+}
+.about {
+  top: 420px;
+  left: 60px;
+  z-index: 2;
+  border: 2px solid magenta;
+  background-color: #fff;
+}
+.about::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  width: 200px;
+  height: 200px;
+  background-color: rgba(128, 0, 128, 0.2); /* soft purple */
+  border-radius: 50%;
+  z-index: 1;
+}
+#name{
+    position: relative;
+    right: 510;
+    bottom: 70;
+    white-space: nowrap;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px;
+    color: cyan;
+}
+.bgee{
+}
+.works{
+    margin-top: 800px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.works h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+.work-container{
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 130px;
+    width: 80%;
+    margin: auto;
+}
+.card{
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.card h3{
+    margin: 15px;
+}
+.card p{
+    color: darkgrey;
+    margin-bottom: 15px;
+}
+.src{
+    border-radius: 6px 6px 0px 0px;
+}

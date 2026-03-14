@@ -1,0 +1,30 @@
+#container{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+.item{
+    border-radius: 8px;
+}
+#leftpanel{
+    grid-column: span 1;
+    grid-row: span 3;
+    background-color: aquamarine;
+}
+#toprightpanel{
+    grid-column: span 3;
+    grid-row: span 2;
+    background-color: blue;
+}
+#footer{
+    grid-column: 1/5;
+    grid-row: 4/5;
+    background-color: brown;
+}
+.num{
+    background-color: blueviolet;
+    
+}
