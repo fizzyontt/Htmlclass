@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f1f5f8;
+  font-family: Arial, sans-serif;
+  color: #102a42;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.questions {
+  width: 90vw;
+  max-width: 620px;
+  margin: 4rem auto;
+}
+
+.title h2 {
+  text-align: center;
+  font-family: "Great Vibes", cursive, sans-serif;
+  font-size: 2.5rem;
+  color: #c59d5f;
+  margin-bottom: 2rem;
+}
+
+.question {
+  background: #fff;
+  border-radius: 0.5rem;
+  padding: 1.5rem 1.5rem 0 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.question-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-transform: capitalize;
+  padding-bottom: 1.5rem;
+}
+
+.question-title p {
+  color: #102a42;
+  letter-spacing: 1px;
+}
+
+.question-btn {
+  font-size: 1.2rem;
+  background: transparent;
+  border-color: transparent;
+  cursor: pointer;
+  color: #c59d5f;
+  transition: all 0.3s linear;
+}
+
+.minus-icon {
+  display: none;
+}
+
+/* Toggle Answer Text */
+.question-text {
+  padding: 1rem 0 1.5rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  display: none;
+}
+
+.show-text .question-text {
+  display: block;
+}
+
+.show-text .minus-icon {
+  display: inline;
+}
+
+.show-text .plus-icon {
+  display: none;
+}
